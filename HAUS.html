@@ -1,0 +1,1275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAUS </title>
+    <style>
+        *{
+            margin: 0%;
+            font-family: 'Open Sans', sans-serif;
+
+        }
+        body{
+            background-image: url("https://housely.com/wp-content/uploads/2023/03/types-of-houses.jpeg");
+            background-attachment: fixed;
+            background-size: 100%;
+            background-repeat: no-repeat;
+            overflow-x: hidden;
+            
+        }
+         .header{
+            display: flex;
+            flex-direction: row;
+            background-color:white ;
+            flex-wrap: nowrap;
+            /* height: 15%; */
+            width: 100%;
+            justify-content: space-evenly;
+            margin-top: 0%;
+            gap: 40%;
+            
+        }
+        .cls1{
+            
+            margin-left: 10%;
+            margin-top: 3%;
+            color: rgb(91, 91, 197);
+        }
+        .cls2{
+            display: flex;
+            /* margin-left: 50%; */
+            padding-left: 0%;
+            width: 100%;
+            height: 30%;
+            padding-top: 3%;
+            gap: 1%;
+            
+        }
+        .cls2>a{
+            display: inline-block;
+            margin-left:3% ;
+            color: black;
+        }
+        
+        
+        .main1 {
+         background-color: rgba(0, 0, 0, 0.7);
+        color: rgb(254, 251, 251);
+        width: 60%;
+        padding: 40px;
+        border-radius: 10px;
+        text-align: center;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        }
+        
+
+          .head1 p {
+          font-size: 24px;
+          font-weight: 600;
+          margin-bottom: 25px;
+          }
+
+          .search-box {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          background: #fff;
+          border-radius: 5px;
+          overflow: hidden;
+          margin-bottom: 25px;
+          }
+
+         .search-box input {
+         flex: 1;
+         padding: 12px;
+         border: none;
+         outline: none;
+        font-size: 16px;
+        }
+
+          .search-box select {
+          padding: 12px;
+          border: none;
+          outline: none;
+          font-size: 16px;
+          border-left: 1px solid #ddd;
+          }
+
+          .search-box button {
+          background-color: #5cb85c;
+          color: white;
+          border: none;
+          padding: 12px 20px;
+          font-size: 16px;
+          cursor: pointer;
+          transition: 0.3s;
+          }
+
+         .search-box button:hover {
+          background-color: #4cae4c;
+           }
+
+         .foot1 {
+          font-size: 14px;
+          color: #ccc;
+          }
+
+        .foot1 a {
+        color: #5cb85c;
+        text-decoration: none;
+        }
+
+        .foot1 a:hover {
+        text-decoration: underline;
+        }
+
+
+
+        .main2{
+            display: inline-block;
+            height: 15%;
+            width: 100%;
+            margin-top: 40%;
+            background-color: white;
+        }
+        .box1{
+            display: inline-block;
+            width: 20%;
+            height: 20%;
+            margin-top: 7%;
+            margin-left: 15%;
+            margin-bottom: 10%;
+           
+        }
+        .box2{
+            display: inline-block;
+            width: 20%;
+            height: 20%;
+            margin-left: 5%;
+        }
+        .box3{
+            display: inline-block;
+            width: 20%;
+            height: 20%;
+            margin-left: 5%;
+        }
+        .box1>p{
+            margin-top: 6%;
+            margin-bottom: 6%;
+        }
+        .box2>p{
+            margin-top: 6%;
+            margin-bottom: 6%;
+        }
+        .box3>p{
+            margin-top: 6%;
+            margin-bottom: 6%;
+        }
+        .main2 i {
+          font-size: 350%;   
+          color: black;      
+          margin-bottom: 5%;
+          display: block; 
+          padding-left: 30%;   
+          }
+
+        
+        
+        .main3>.h2{
+            margin-left: 35%;
+            
+            background-color: white;
+            height: 20%;
+            width: 100%;
+        }
+        
+        .main3{
+            
+            background-color: white;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            gap: 60%;
+        }
+        .row1{
+            display: flex;
+            flex-direction: row;
+            margin-left: 10%;
+            margin-top: 8%;
+        }
+        .row2{
+            display: flex;
+            flex-direction: row;
+             margin-left: 16%;
+             margin-top: 3%;
+               
+        }
+        .img1, .img2, .img3, .img4, .img5 {
+           position: relative;
+            /* width: 28%;
+           overflow: hidden; */
+          }
+        .img1>img{
+            height: 100%;
+            width: 90%;
+            flex-shrink: 2;
+            filter: brightness(70%);
+            transition: 0.4s;
+            border-radius: 3%;
+        }
+        .img2>img{
+            height: 100%;
+            width: 90%;
+            flex-shrink: 2;
+            filter: brightness(70%);
+            transition: 0.4s;
+            border-radius: 3%;
+        }
+        .img3>img{
+            height: 90%;
+            width: 90%;
+            filter: brightness(70%);
+            transition: 0.4s;
+            border-radius: 3%;
+        }
+        .img4>img{
+            height: 90%;
+            width: 90%;
+            filter: brightness(70%);
+            transition: 0.4s;
+            border-radius: 3%;
+        }
+        .img5>img{
+            height: 90%;
+            width: 90%;
+            filter: brightness(70%);
+            transition: 0.4s;
+            border-radius: 3%;
+        }
+        .img1:hover img,
+        .img2:hover img,
+        .img3:hover img,
+        .img4:hover img,
+        .img5:hover img {
+          transform: scale(1.05);
+          filter: brightness(50%);
+        }
+      .inside {
+          position: absolute;
+          top: 50%;
+          left: 50%;
+          transform: translate(-50%, -50%);
+          text-align: center;
+          color: white;
+          width: 80%;
+        }
+      .inside>p{
+        color: white;
+      }     
+        
+        
+        .main4{
+            color: white;
+            background-color:  rgba(9, 9, 9, 0.312);
+        }
+        .main4>h2{
+            margin-left: 45%;
+            height: 40%;
+            margin-top: 5%;
+        }
+        .main4>p{
+            margin-left: 25%;
+            margin-top: 2%;
+            margin-bottom: 3%;
+        }
+        .main4>button{
+            margin-left: 45%;
+            color: white;
+            background-color: rgb(82, 82, 231);
+            margin-bottom: 3%;
+            height: 15%;
+            width: 15%;
+        }
+        .main5>.h2{
+            
+            margin-left: 45%;
+            height: 20%;
+            width: 100%;
+            margin-bottom: 8%;
+            padding-top: 5%;
+       
+        }
+        .main5{
+            background-color: white;
+        }
+       
+
+        
+       .grid {
+        display: grid;
+        background-color: white;
+        grid-template-areas:
+        'child1 child2 child3'
+        'child4 child5 child6';
+        gap: 3%;
+         padding: 3%;
+         }
+
+          
+        .child1, .child2, .child3, .child4, .child5, .child6 {
+         border-radius: 8%;
+         overflow: hidden;
+         box-shadow: 0 0.8% 1.6% rgba(0, 0, 0, 0.12);
+         background-color: #fff;
+         transition: transform 0.3s ease;
+         position: relative;
+         margin-bottom: 5%;
+        }
+
+        .child1:hover,
+         .child2:hover,
+         .child3:hover,
+         .child4:hover,
+        .child5:hover,
+        .child6:hover {
+              transform: translateY(-3%);
+         }
+
+         
+        .house {
+         position: relative;
+         }
+
+        .house > img {
+         width: 100%;
+         height: 100%;
+         object-fit: cover;
+         }
+
+       
+        .favorite-btn {
+        position: absolute;
+        top: 5%;
+        right: 5%;
+        background-color: white;
+        border: none;
+        border-radius: 50%;
+        width: 9%;
+        height: 9%;
+        box-shadow: 0 0.5% 1.5% rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+         }
+
+          .favorite-btn i {
+           color: #1a73e8;
+            font-size: 90%;
+            }
+
+          .favorite-btn:hover {
+           background-color: #f2f5ff;
+           }
+
+        .favorite-btn.active i {
+            color: #e91e63;
+         } 
+
+
+          .proinfo {
+           padding: 5% 7%;
+           }
+
+          .proinfo h3 {
+          font-size: 120%;
+          color: #2a2a2a;
+          margin-bottom: 3%;
+           }
+
+           .location {
+           color: #777;
+            font-size: 95%;
+            margin-bottom: 4%;
+            }
+
+            .status {
+              background-color: #00c78b;
+              color: white;
+              font-size: 75%;
+               padding: 1.5% 3%;
+               border-radius: 6%;
+               text-transform: uppercase;
+             }
+
+            .price {
+             font-size: 130%;
+             color: #1a73e8;
+              margin: 4% 0;
+              }
+
+            .price span {
+             color: #888;
+             font-size: 85%;
+             }
+
+
+            .prodet {
+             display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            text-align: center;
+            border-top: 0.2% solid #eee;
+            margin-top: 5%;
+               padding-top: 3%;
+            }
+
+            .prodet div {
+             font-size: 90%;
+             color: #555;
+             }
+             .main6{
+                display: flex;
+                flex-direction: row;
+               
+             }
+             .main6>.text{
+                width: 50%;
+                height: 70%;
+                background-color: #050a29;
+                padding-left: 8%;
+                padding-right: 5%;
+                padding-top: 5%;
+                padding-bottom: 6%;
+                color: white;
+             }
+             .text>p{
+                margin-top: 8%;
+                margin-bottom: 5%;
+             }
+             .pic>img{
+                height: 100%;
+                width: 290%;
+                
+             }
+             .main7 {
+             width: 100%;
+            background-color: #f8f9fa;
+            text-align: center;
+             padding: 70px 0;
+            }
+
+            .main7 h2 {
+  
+              margin-bottom: 40px;
+  
+ 
+            }
+
+
+
+
+
+          .flex1,
+          .flex2 {
+           display: flex;
+           justify-content: center;
+           align-items: stretch;
+           gap: 30px;
+           margin: 30px auto;
+           flex-wrap: wrap;
+           width: 85%;
+           }
+
+
+.flex1 div,
+.flex2 div {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 30px 20px;
+  width: 30%;
+  min-width: 250px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  opacity: 0;                    
+  transform: translateY(40px);   
+  animation: fadeUp 1.2s ease forwards;
+}
+
+
+.flex1 div:nth-child(1) { animation-delay: 0.2s; }
+.flex1 div:nth-child(2) { animation-delay: 0.4s; }
+.flex1 div:nth-child(3) { animation-delay: 0.6s; }
+.flex2 div:nth-child(1) { animation-delay: 0.8s; }
+.flex2 div:nth-child(2) { animation-delay: 1s; }
+.flex2 div:nth-child(3) { animation-delay: 1.2s; }
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.flex1 div:hover,
+.flex2 div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+
+.flex1 i,
+.flex2 i {
+  font-size: 45px;
+  color: #0d6efd;
+  margin-bottom: 15px;
+  display: inline-block;
+  background-color: #e8f0fe;
+  padding: 20px;
+  border-radius: 50%;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.flex1 div:hover i,
+.flex2 div:hover i {
+  background-color: #0d6efd;
+  color: #fff;
+  transform: scale(1.1);
+}
+
+
+.flex1 h3,
+.flex2 h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+
+.flex1 p,
+.flex2 p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+
+           .main8 {
+    text-align: center;
+    padding: 60px 0;
+    background-color: #f8f8f8;
+    overflow: hidden;
+}
+
+.main8 .h2 h2 {
+   
+    margin-bottom: 40px;
+    color: #222;
+}
+
+.slider {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.flex3 {
+    display: flex;
+    gap: 30px;
+    animation: scroll 10s linear infinite;
+}
+
+
+
+.det1, .det2, .det3, .det4 {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    width: 250px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    flex-shrink: 0;
+}
+
+.det1:hover, .det2:hover, .det3:hover, .det4:hover {
+    transform: scale(1.05);
+}
+
+.im img {
+    width: 80%;
+    height: 80%;
+    border-radius: 80%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 1.2em;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+p {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+            .main9{
+                background-color: #070606d7;
+                color: white;
+                
+            }
+            .flex4{
+                display: flex;
+                direction: row;
+                height: 80%;
+                width: 90%;
+                column-gap: 5%;
+                padding-left: 13%;
+                padding-top: 10%;
+                
+            }
+            .main9 a{
+                color: rgba(211, 211, 211, 0.595);
+                
+            }
+            .div2{
+                width: 65%;
+            }
+            .div3{
+                width: 65%;
+                margin-right: 5%;
+            }
+            .div1>h3,.div2>h3,.div3>h3,.div4>h3{
+                padding-bottom: 7%;
+            }
+            .main9 a>span{
+                font-size: smaller;
+                color: rgba(123, 123, 123, 0.519);
+            }
+            .footer{
+                padding-top: 10%;
+                padding-bottom: 10%;
+            }
+            .favi img {
+            width: 30px;
+            height: 30px;
+            
+            
+            }
+
+           .favi img:hover {
+            
+           transform: scale(1.1);
+
+            }
+            .favi{
+                padding-top: 10%;
+                padding-bottom: 10%;
+                padding-left: 40%;
+            }
+            .foot{
+                display: flex;
+                padding-left: 14%;
+                
+            }
+
+            
+
+@media (max-width: 768px) {
+  .det {
+    width: 80%;
+  }
+
+  .h2 h2 {
+    font-size: 1.7em;
+  }
+}
+
+@media screen and (min-width:426px) and (max-width:769px){
+  body{
+            background-image: url("https://housely.com/wp-content/uploads/2023/03/types-of-houses.jpeg");
+            background-attachment: fixed;
+            background-size: 100%;
+            background-repeat: no-repeat;
+            overflow-x: hidden;
+            
+        }
+    .main6>.pic{
+        width: 17%;
+    }
+    .header>.cls2{
+    margin-right: 14%;
+}
+.main1{
+  margin-bottom: 15%;
+}
+.main2{
+  margin-top: 55%;
+}
+
+}
+
+
+ @media (max-width: 1024px) {
+      .main1 {
+        width: 80%;
+        padding: 40px;
+      }
+
+      .header {
+        padding: 1rem 5%;
+
+      }
+
+      .cls2 a {
+        margin-left: 1rem;
+      }
+    }
+
+    
+
+    @media screen and (min-width:320px) and (max-width: 426px) {
+      *{
+        margin: 0%;
+      }
+      .header {
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 45%;
+      }
+      body{
+            background-image: url("https://housely.com/wp-content/uploads/2023/03/types-of-houses.jpeg");
+            background-attachment: fixed;
+            background-size: 100%;
+            background-repeat: no-repeat;
+            overflow-x: hidden;
+            
+        }
+      .cls2 {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .cls2 a {
+        margin: 0.5rem 0;
+      }
+
+      .search-box {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .search-box input,
+      .search-box select,
+      .search-box button {
+        width: 100%;
+        border: none;
+        border-bottom: 1px solid #ddd;
+      }
+
+      .main1 {
+        width: 75%;
+        font-size: smaller;
+        height: 55%;
+        
+        margin-top: 25%;
+      }
+      .main1 p{
+        font-size: smaller;
+        margin-bottom: 1%;
+        
+      }
+      .main1 .search-box{
+        height: 20%;
+        font-size: smaller;
+      }
+
+      .main2 {
+        flex-direction: column;
+        gap: 2rem;
+        margin-top: 90%;
+
+      }
+
+      .box {
+        max-width: 100%;
+      }
+      .main6>.pic{
+        width:17%;
+      }
+      .main3>.h2{
+        font-size: medium;
+      }
+      .main3 p,h3{
+        font-size: small;
+      }
+      .main5>.h2{
+        font-size: medium;
+        margin-left: 25%;
+      }
+      .main9>.flex4{
+        font-size: smaller;
+      }
+      .main9 h3{
+        font-size: smaller;
+      }
+      .form>input,button{
+        width: 65%;
+        height: 10%;
+      }
+    }
+         
+
+
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="cls1">
+            <h2 color="blue">HAUS.</h2>
+        </div>
+        <div class="cls2">
+            <a href="#" >HOME</a>
+            <a href="#">PROPERTIES</a>
+            <a href="#">AGENTS</a>
+            <a href="#">ABOUT</a>
+            <a href="#">CONTACT</a>
+        </div>        
+    </div>
+    
+    <div class="main1">
+  <div class="content1">
+    <div class="head1">
+      <p>Search your next dream home here</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" placeholder="Enter address, ZIP code, Neighborhood">
+      <select>
+        <option>For Rent</option>
+        <option>For Sale</option>
+      </select>
+      <button>Start Search</button>
+    </div>
+
+    <div class="foot1">
+      <p>
+        A free HTML5 template by 
+        <a href="#">uicookies.com</a> under license 
+        <a href="#">Creative Commons 3.0</a>
+      </p>
+    </div>
+  </div>
+</div>
+
+    <div class="main2">
+        <div class="box1">
+            <i class="bi bi-award" ></i>
+            <h3>Award Winning Brooker</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
+            <a href="">Find out more</a>
+        </div>
+        <div class="box2">
+            <i class="bi bi-house-heart"></i>
+            <h3>New Houses</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
+            <a href="">Find out more</a>
+        </div>
+        <div class="box3">
+            
+            <i class="bi bi-currency-dollar"></i>
+            
+            <h3>Affordable Houses</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
+            <a href="">Find out more</a>
+        </div>
+    </div>
+    
+    
+    <div class="main3">
+        <div class="h2">
+        <h2>Explore Our Neighborhoods</h2>
+        </div>
+        <div class="row1">
+        <div class="img1">
+            <img src="https://uicookies.com/demo/theme/haus/img/slider_2.jpg" alt="">
+            <div class="inside">
+                <h3>New York</h3>
+                <p>430 Properties</p>
+            </div>
+        </div>
+        <div class="img2">
+            <img src="https://uicookies.com/demo/theme/haus/img/slider_1.jpg" alt="">
+            <div class="inside">
+                <h3>San Francisco</h3>
+                <p>294 Properties</p>
+            </div>
+        </div>
+        </div>
+        <div class="row2">
+        <div class="img3">
+            <img src="https://uicookies.com/demo/theme/haus/img/slider_3.jpg" alt="">
+            <div class="inside">
+                <h3>Brooklyn</h3>
+                <p>300 Properties</p>
+            </div>
+        </div>
+        <div class="img4">
+            <img src="https://uicookies.com/demo/theme/haus/img/slider_4.jpg" alt="">
+            <div class="inside">
+                <h3>Chicago</h3>
+                <p>268 Properties</p>
+            </div>
+        </div>
+        <div class="img5">
+            <img src="https://uicookies.com/demo/theme/haus/img/slider_2.jpg" alt="">
+            <div class="inside">
+                <h3>Los Angeles</h3>
+                <p>342 Properties</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="main4">
+        <h2>Best Home & Properties</h2>
+        <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+        <button>Find Out</button>
+    </div>
+    <div class="main5">
+        <div class="h2">
+            <h2>Featured Listing</h2>
+        </div>
+        <div class="grid">
+            <div class="child1">
+                <div class="house">
+                <img src="https://uicookies.com/demo/theme/haus/img/slider_1.jpg" alt="" class="property-image">
+                <button class="favorite-btn">
+                  <i class="bi bi-heart-fill"></i>
+                </button>
+                </div>
+                <div class="proinfo">
+                <h3>3 Bed Room Property for Sale</h3>
+                <p class="location"><i class="bi bi-geo-alt-fill"></i> 360 W Wellington Chicago, IL 60657</p>
+                <span>FOR SALE</span>
+                <p class="price">$ 1,121,000 <span>/ month</span></p>
+                <div class="prodet">
+                    <div><strong>Area</strong><br>2400 m²</div>
+                    <div><strong>Beds</strong><br>3</div>
+                    <div><strong>Baths</strong><br>2</div>
+                     <div><strong>Garages</strong><br>1</div>
+                </div>
+                </div>
+            </div>
+            <div class="child2">
+                <div class="house">
+                <img src="https://uicookies.com/demo/theme/haus/img/slider_2.jpg" alt="" class="property-image">
+                <button class="favorite-btn">
+                  <i class="bi bi-heart-fill"></i>
+                </button>
+                </div>
+                <div class="proinfo">
+                <h3>3 Bed Room Property for Sale</h3>
+                <p class="location"><i class="bi bi-geo-alt-fill"></i> 360 W Wellington Chicago, IL 60657</p>
+                <span>FOR SALE</span>
+                <p class="price">$ 1,121,000 <span>/ month</span></p>
+                <div class="prodet">
+                    <div><strong>Area</strong><br>2400 m²</div>
+                    <div><strong>Beds</strong><br>3</div>
+                    <div><strong>Baths</strong><br>2</div>
+                     <div><strong>Garages</strong><br>1</div>
+                </div>
+                </div>
+            </div>
+            <div class="child3">
+                <div class="house">
+                <img src="https://uicookies.com/demo/theme/haus/img/slider_3.jpg" alt="" class="property-image">
+                <button class="favorite-btn">
+                  <i class="bi bi-heart-fill"></i>
+                </button>
+                </div>
+                <div class="proinfo">
+                <h3>3 Bed Room Property for Sale</h3>
+                <p class="location"><i class="bi bi-geo-alt-fill"></i> 360 W Wellington Chicago, IL 60657</p>
+                <span>FOR SALE</span>
+                <p class="price">$ 1,121,000 <span>/ month</span></p>
+                <div class="prodet">
+                    <div><strong>Area</strong><br>2400 m²</div>
+                    <div><strong>Beds</strong><br>3</div>
+                    <div><strong>Baths</strong><br>2</div>
+                     <div><strong>Garages</strong><br>1</div>
+                </div>
+                </div>
+            </div>
+            <div class="child4">
+                <div class="house">
+                <img src="https://uicookies.com/demo/theme/haus/img/slider_4.jpg" alt="" class="property-image">
+                <button class="favorite-btn">
+                  <i class="bi bi-heart-fill"></i>
+                </button>
+                </div>
+                <div class="proinfo">
+                <h3>3 Bed Room Property for Sale</h3>
+                <p class="location"><i class="bi bi-geo-alt-fill"></i>360 W Wellington Chicago, IL 60657</p>
+                <span>FOR SALE</span>
+                <p class="price">$ 1,121,000 <span>/ month</span></p>
+                <div class="prodet">
+                    <div><strong>Area</strong><br>2400 m²</div>
+                    <div><strong>Beds</strong><br>3</div>
+                    <div><strong>Baths</strong><br>2</div>
+                     <div><strong>Garages</strong><br>1</div>
+                </div>
+                </div>
+            </div>
+            <div class="child5">
+                <div class="house">
+                <img src="https://uicookies.com/demo/theme/haus/img/slider_2.jpg" alt="" class="property-image">
+                <button class="favorite-btn">
+                  <i class="bi bi-heart-fill"></i>
+                </button>
+                </div>
+                <div class="proinfo">
+                <h3>3 Bed Room Property for Sale</h3>
+                <p class="location"><i class="bi bi-geo-alt-fill"></i> 360 W Wellington Chicago, IL 60657</p>
+                <span>FOR SALE</span>
+                <p class="price">$ 1,121,000 <span>/ month</span></p>
+                <div class="prodet">
+                    <div><strong>Area</strong><br>2400 m²</div>
+                    <div><strong>Beds</strong><br>3</div>
+                    <div><strong>Baths</strong><br>2</div>
+                     <div><strong>Garages</strong><br>1</div>
+                </div>
+                </div>
+            </div>
+            <div class="child6">
+                <div class="house">
+                <img src="https://uicookies.com/demo/theme/haus/img/slider_1.jpg" alt="" class="property-image">
+                <button class="favorite-btn">
+                  <i class="bi bi-heart-fill"></i>
+                </button>
+                </div>
+                <div class="proinfo">
+                <h3>3 Bed Room Property for Sale</h3>
+                <p class="location"><i class="bi bi-geo-alt-fill"></i> 360 W Wellington Chicago, IL 60657</p>
+                <span>FOR SALE</span>
+                <p class="price">$ 1,121,000 <span>/ month</span></p>
+                <div class="prodet">
+                    <div><strong>Area</strong><br>2400 m²</div>
+                    <div><strong>Beds</strong><br>3</div>
+                    <div><strong>Baths</strong><br>2</div>
+                     <div><strong>Garages</strong><br>1</div>
+                </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="main6">
+        <div class="text">
+            <p>why choose us</p>
+            <h2>You Will Love Our Services</h2>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language <br>
+                <br>
+              A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a paradisematic country, in which roasted parts of sentences fly into your mouth.</p><br><br>
+              <button type="button" class="btn btn-primary">FIND OUT MORE</button>
+        </div>
+        <div class="pic">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzUlSuwiRhjxPrN1xeJZ96yH30c1wxE4mDAw&s" alt="">
+        </div>
+    </div>
+    <div class="main7">
+        <h2>Our Services</h2>
+        <div class="flex1">
+            <div class="con1">
+                <i class="bi bi-list-task"></i>
+                <h3>Property Listing</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+            <div class="con2">
+                <i class="bi bi-plugin"></i>
+                <h3>Property Management</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+            <div class="con3">
+                <i class="bi bi-tag-fill"></i>
+                <h3>Renting Properties</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+            </div>
+            <div class="flex2">
+            <div class="con4">
+                <i class="bi bi-send"></i>
+                <h3>Selling Properties</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+            <div class="con5">
+                <i class="bi bi-house-check"></i>
+                <h3>Brook A Property</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+            <div class="con6">
+                <i class="bi bi-search"></i>
+                <h3>Search Property</h3>
+                <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts.</p>
+            </div>
+            </div>
+        
+    </div>
+    <div class="main8">
+        <div class="h2">
+            <h2>Our Agents</h2>
+        </div>
+        <div class="flex3">
+            <div class="det1">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_1.jpg" alt="">
+                </div>
+                <h3>Jeremy Slater</h3>
+                <p>Real Estate Brooker</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det2">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_2.jpg" alt="">
+                </div>
+                <h3>James Butterly</h3>
+                <p>Buying Agent</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det3">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_3.jpg" alt="">
+                </div>
+                <h3>James Smith</h3>
+                <p>Real Estate Brooker</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det4">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_4.jpg" alt="">
+                </div>
+                <h3>Chris White</h3>
+                <p>Selling Agent</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det1">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_1.jpg" alt="">
+                </div>
+                <h3>Jeremy Slater</h3>
+                <p>Real Estate Brooker</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det2">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_2.jpg" alt="">
+                </div>
+                <h3>James Butterly</h3>
+                <p>Buying Agent</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det3">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_3.jpg" alt="">
+                </div>
+                <h3>James Smith</h3>
+                <p>Real Estate Brooker</p>
+                <a href="">View Details</a>
+            </div>
+            <div class="det4">
+                <div class="im">
+                    <img src="https://uicookies.com/demo/theme/haus/img/person_4.jpg" alt="">
+                </div>
+                <h3>Chris White</h3>
+                <p>Selling Agent</p>
+                <a href="">View Details</a>
+            </div>
+        </div>
+    </div>
+    <div class="main9">
+        <div class="flex4">
+        <div class="div1">
+            <h3>ABOUT HAUS</h3>
+            <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the blind texts</p>
+            <a href="">Read more...</a>
+        </div>
+        <div class="div2">
+            <h3>QUICK LINKS</h3>
+            <a href="">Property Listing</a><br>
+            <br>
+            <a href="">Rent Properties</a><br>
+            <br>
+            <a href="">Sell Properties</a><br>
+            <br>
+            <a href="">Agents</a><br>
+            <br>
+            <a href="">Testimonial</a>
+        </div>
+        <div class="div3">
+            <h3>POPULAR CITIES</h3>
+            <a href="">New York <span>(320 properties)</span></a><br>
+            <br>
+            <a href="">San Francisco <span>(294 properties)</span></a><br>
+            <br>
+            <a href="">Brooklyn <span>(300 properties)</span></a><br>
+            <br>
+            <a href="">Chicago <span>(268 properties)</span></a><br>
+            <br>
+            <a href="">Los Angeles <span>(342 properties)</span></a>
+        </div>
+         <div class="div4">
+            <h3>SUBSCRIBE</h3>
+            <p>Far far away behind the word mountains far from</p>
+            <div class="form">
+            <input type="email" name="email" id=""><br>
+            <button type="button" class="btn btn-info">Info</button>
+            </div>
+
+            </div>
+         </div>
+         <div class="foot">
+           <div class="footer">
+            <p>@2017 <a href="https://uicookies.com/">uiCookies:Haus.</a>Designed by VEMULA SIRI</p>
+            <p>Demo Photos from <a href="https://pixabay.com/">Pixabay</a>& <a href="https://unsplash.com/">Unsplash</a></p>
+          </div>
+          <div class="favi">
+            <i class="bi bi-twitter"></i>
+            <i class="bi bi-facebook"></i>
+            <i class="bi bi-instagram"></i>
+          </div>
+         </div>
+    </div>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</body>
+</html>
